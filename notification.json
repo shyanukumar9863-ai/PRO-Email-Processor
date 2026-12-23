@@ -1,8 +1,8 @@
-
 {
   "active": true,
   "text_color": "#FDE047",
   "bg_color": "#1A162B",
+  "font_family": "serif",
   "bold": true,
   "italic": false,
   "font_size": 13,
