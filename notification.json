@@ -1,1 +1,20 @@
 
+{
+  "active": true,
+  "text_color": "#FDE047",
+  "bg_color": "#1A162B",
+  "bold": true,
+  "italic": false,
+  "font_size": 13,
+  "animations": {
+    "marquee": true,
+    "slide_up": false,
+    "fade": false,
+    "typewriter": false,
+    "blink": false
+  },
+  "messages": [
+    "🔥 नया अपडेट: Smart Work अब पहले से तेज़ है!",
+    "📢 सूचना: सही स्पीड के लिए Interval 30 सेकंड रखें।"
+  ]
+}
