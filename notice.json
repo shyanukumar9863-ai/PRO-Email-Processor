@@ -15,6 +15,8 @@
   },
   "messages": [
     "🔥 नया अपडेट: Smart Work अब पहले से तेज़ है!",
-    "📢 सूचना: सही स्पीड के लिए Interval 30 सेकंड रखें।"
+    "📢 सूचना: सही काम के लिए Interval 60 सेकंड रखें।",
+    "📢 सूचना: सही काम को लागी Interval 60 सेकंड राख्नुहोस्।",
+    "📢 Notice: Set the interval to 60 seconds for proper operation."
   ]
 }
