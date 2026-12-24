@@ -4,11 +4,11 @@
   "bg_color": "#1A162B",
   "font_family": "serif",
   "bold": true,
-  "italic": false,
+  "italic": true,
   "font_size": 13,
   "animations": {
-    "marquee": true,
-    "slide_up": false,
+    "marquee": false,
+    "slide_up": true,
     "fade": false,
     "typewriter": false,
     "blink": false
