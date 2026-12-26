@@ -7,16 +7,16 @@
   "italic": true,
   "font_size": 13,
   "animations": {
-    "marquee": false,
-    "slide_up": true,
+    "marquee": true,
+    "slide_up": false,
     "fade": false,
     "typewriter": false,
     "blink": false
   },
   "messages": [
     "🔥 नया अपडेट: Smart Work अब पहले से तेज़ है!",
-    "📢 सूचना: सही काम के लिए Interval 60 सेकंड रखें।",
-    "📢 सूचना: सही काम को लागी Interval 60 सेकंड राख्नुहोस्।",
-    "📢 Notice: Set the interval to 60 seconds for proper operation."
+    "🚀 SMART WORK APP — Multi-Account Gmail Automation | Auto Inbox & Spam Check, Link Verify & Account Switch | 🎉 1 MONTH FREE TRIAL — Download Now! 👇",
+    "🚀 SMART WORK APP — मल्टी-अकाउंट Gmail ऑटोमेशन | ऑटो Inbox व Spam चेक, लिंक वेरिफाई और अकाउंट स्विच | 🎉 पूरे 1 महीने का FREE ट्रायल — अभी डाउनलोड करें! 👇",
+    "🚀 SMART WORK APP — मल्टि-एकाउन्ट Gmail अटोमेसन | अटो Inbox र Spam चेक, लिङ्क भेरिफाई र एकाउन्ट स्विच | 🎉 १ महिनाको नि:शुल्क ट्रायल — अहिले नै डाउनलोड गर्नुहोस्! 👇."
   ]
 }
