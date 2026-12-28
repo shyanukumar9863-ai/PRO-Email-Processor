@@ -5,7 +5,7 @@
   "font_family": "serif",
   "bold": true,
   "italic": true,
-  "font_size": 13,
+  "font_size": 18,
   "animations": {
     "marquee": true,
     "slide_up": false,
